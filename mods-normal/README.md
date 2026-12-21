@@ -1,6 +1,6 @@
 # Mods da versão Normal
 
-Experiência completa do Fable: 272 mods.
+272 mods · Minecraft 1.21.1 · NeoForge 21.1.248
 
 Os mods são baixados pelo launcher. Colocar arquivos nesta pasta não muda o modpack.
 
