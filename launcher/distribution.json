@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0+202612211306",
+  "version": "2.0.0+202612211335",
   "offlineLogin": true,
   "discord": {
     "clientId": "1500587745150636112",
@@ -14,7 +14,7 @@
       "description": "Servidor FABLE de Minecraft Roleplay RPG medieval.",
       "icon": "http://151.242.227.173/launcher/server-icon.png",
       "version": "1.0.0",
-      "address": "151.242.227.173",
+      "address": "169.155.126.161:25565",
       "javaOptions": {
         "supported": ">=21",
         "suggestedMajor": 21,
